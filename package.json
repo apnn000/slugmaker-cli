@@ -1,0 +1,18 @@
+{
+  "name": "slugmaker-cli",
+  "version": "0.1.0",
+  "description": "Turn titles into URL slugs with transliteration and collision suffixes.",
+  "type": "module",
+  "author": "apnn000",
+  "license": "MIT",
+  "bin": {
+    "slugify": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
